@@ -1,62 +1,50 @@
 # Chimpiri Rohith
 
-I build end-to-end systems that integrate LLMs into real-world workflows. I prefer systems that are observable, predictable, and don't fall apart under load. Currently building at NEWGEN.
+Full-stack engineer who builds AI agents into real products. Software Engineer at Boston Bioprocess, working on Yanta, an MES and LIMS for bioprocessing.
 
-[Portfolio](https://rohith-reddy-20.vercel.app/) • [LinkedIn](https://linkedin.com/in/chimpiri-rohith) • [Email](mailto:rohith18151821@gmail.com)
-
----
-
-## Technical Stack
-
-* **Languages:** TypeScript, Python, SQL
-* **Frontend:** React, Next.js, HTML/CSS
-* **Backend:** Node.js, FastAPI
-* **Data:** PostgreSQL, Pinecone
-* **AI / LLMs:** LangChain, LangGraph, OpenAI, RAG
-* **Integrations:** Twilio, Firebase
-* **Infrastructure:** Turborepo, Docker, Git, Google Cloud
+[rohithc.xyz](https://rohithc.xyz) • [LinkedIn](https://linkedin.com/in/chimpiri-rohith) • [Email](mailto:rohith18151821@gmail.com)
 
 ---
 
-## Featured Work
+## Work
 
-### [Supply Genie](https://github.com/RohithReddy20/supply-genie)
-* **The Problem:** Resolving a delayed shipment involves messy manual coordination—checking an API, making a phone call, and updating Slack.
-* **The System:** A FastAPI backend that handles supply chain exceptions by coordinating actions across external APIs, voice calls, and chat using a state-driven approach.
-* **The Constraint:** Keeping system state consistent during live voice interactions while handling low-latency Twilio streams and unpredictable external API failures.
-* **The Outcome:** Automates routine delay handling across APIs, voice, and chat, reducing manual coordination to only edge-case exceptions.
+**Software Engineer, [Boston Bioprocess](https://www.bostonbioprocess.com)** (Apr 2026 – Present, remote)
+* Built Ask AI, an agent that takes on scientists' work across the platform: it pulls run data, builds charts, fills their notebooks, drafts batch-record reports and more. Scientists keep or undo each change.
+* Built batch-record reports and PDF exports that pull live schedules, elapsed times and process graphs into documents that match the on-screen preview.
+* Cut scheduling-calendar redraws from ~900 ms to under 155 ms.
+* Built backend integration tests on real per-tenant PostgreSQL databases, with a CI merge gate.
 
-### Vestra Assets – Financial Processing SaaS
-* **The Problem:** Extracting line items from varied bank statements and tax returns required heavy manual review because OCR is imperfect.
-* **The System:** A split-pane Next.js UI pairing the original PDF with extracted data forms. A Flask backend calculates a synthetic confidence score for extractions.
-* **The Constraint:** Rendering forms with 1,000+ extracted fields simultaneously crashed the browser. Fixed by implementing UI virtualization to lock the page at 60fps.
-* **The Outcome:** Processing thousands of documents daily, the system entirely skips manual review for extractions scoring above 98%, routing only edge cases to human operators.
+**Software Design Engineer II → Senior Software Design Engineer II, Newgen** (Jan 2023 – Mar 2026)
+* Full-stack work with data scientists on an enterprise GenAI platform for banking, including RAG pipelines over 10,000+ pages of bank documents.
+* Rebuilt the frontend design system as a reusable React component library.
+* Built document-processing review screens with bounding-box inspection, and the model-building UI.
+* Mentored 3 junior developers.
+
+**React Developer Intern, Aisence Technologies** (Aug 2022 – Dec 2022)
+* Built the React web app for a commercial real-estate platform, which became the main investor-facing product.
 
 ---
 
-## Professional Experience
+## Selected projects
 
-**Senior Software Engineer — NEWGEN** (Oct 2025 – Present)
-* Extracted UI pieces into a decoupled React component library to standardize frontend patterns across the platform.
-* Rewrote the engineering onboarding documentation and local setup scripts, cutting the time to first commit for new hires from 6 weeks to 3 weeks.
+* **[Yanta MES/LIMS](https://rohithc.xyz/projects/yanta-mes-lims)**: report builder, scheduling calendar, data grid and Ask AI at Boston Bioprocess.
+* **[AgentRamp](https://rohithc.xyz/projects/agentramp)**: enterprise policy, training and knowledge platform. Built the Clara assistant's chat and notification delivery.
+* **[Vestra Assets](https://rohithc.xyz/projects/vestra-assets)**: turns financial statements into reviewable transaction data, from upload to export.
+* **[ad-compliance-agent](https://github.com/RohithReddy20/ad-compliance-agent)**: reviews telehealth ads (text, image, video) for FDA and FTC compliance risk, with an eval harness.
+* **[docextract](https://github.com/RohithReddy20/docextract)**: PDF plus JSON Schema in, schema-valid JSON out, with the source text for every value.
+* **[docparse](https://github.com/RohithReddy20/docparse)**: hybrid PDF parser built on open models, scored on ParseBench.
 
-**Software Engineer** (Jan 2023 – Oct 2025)
-* Built a drag-and-drop UI for composing ML pipelines using ReactFlow. Integrated TanStack Query to poll node execution status and stream live logs.
-* Reduced latency on heavy API endpoints by 20% by restructuring underlying Postgres queries with more efficient aggregations and adding targeted indexes.
+---
 
-**Software Engineering Intern — AISENCE TECHNOLOGIES** (Aug 2022 – Dec 2022)
-* Built the real-time group chat feature for a commercial real estate platform using WebSockets and Firebase.
+## Stack
+
+* **Languages and frontend:** TypeScript, Python, SQL, JavaScript, React, Next.js, TanStack Query, React Flow
+* **Backend and AI:** FastAPI, Node.js, tRPC, REST, AI agents, tool calling, RAG, LangGraph, MCP servers
+* **Data and delivery:** PostgreSQL, pgvector, SQLAlchemy, AWS, Azure, Docker, GitHub Actions, pytest, Playwright
 
 ---
 
 ## Education
 
-**National Institute of Technology Manipur**  
-B.Tech in Electronics and Communication Engineering (CGPA: 8.43) • Graduated June 2023
-
----
-
-## Activity 
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RohithReddy20&show_icons=true&hide_border=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=58a6ff)](https://github.com/RohithReddy20)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RohithReddy20&layout=compact&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff)](https://github.com/RohithReddy20)
+**National Institute of Technology Manipur**
+B.Tech, Electronics and Communication Engineering (CGPA 8.43) • 2023
