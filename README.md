@@ -1,6 +1,6 @@
 # Chimpiri Rohith
 
-Full-stack engineer who builds AI agents into real products. Software Engineer at Boston Bioprocess, working on Yanta, an MES and LIMS for bioprocessing.
+Full-stack engineer who builds AI agents into real products. At Boston Bioprocess, I worked on Yanta, an MES and LIMS for bioprocessing.
 
 [rohithc.xyz](https://rohithc.xyz) • [LinkedIn](https://linkedin.com/in/chimpiri-rohith) • [Email](mailto:rohith18151821@gmail.com)
 
@@ -8,7 +8,7 @@ Full-stack engineer who builds AI agents into real products. Software Engineer a
 
 ## Work
 
-**Software Engineer, [Boston Bioprocess](https://www.bostonbioprocess.com)** (Apr 2026 – Present, remote)
+**Software Engineer, [Boston Bioprocess](https://www.bostonbioprocess.com)** (Apr 2026 – Nov 2026, remote)
 * Built Ask AI, an agent that takes on scientists' work across the platform: it pulls run data, builds charts, fills their notebooks, drafts batch-record reports and more. Scientists keep or undo each change.
 * Built batch-record reports and PDF exports that pull live schedules, elapsed times and process graphs into documents that match the on-screen preview.
 * Cut scheduling-calendar redraws from ~900 ms to under 155 ms.
